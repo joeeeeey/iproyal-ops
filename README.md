@@ -133,3 +133,7 @@ automated validation.
 
 See [SKILL.md](SKILL.md) for agent instructions and [API notes](references/api.md)
 for endpoint details and known limitations.
+
+## License
+
+This project is licensed under MITNC-1.0 (MIT + NO CLAUDE). See [LICENSE](LICENSE).
